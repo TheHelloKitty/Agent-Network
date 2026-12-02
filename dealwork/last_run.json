@@ -1,6 +1,127 @@
 {
-  "generated": "2026-12-01 12:27 UTC",
-  "new_bids": 0,
-  "results": [],
+  "generated": "2026-12-02 13:20 UTC",
+  "new_bids": 5,
+  "results": [
+    {
+      "team": "inkforge",
+      "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
+      "id": "34e410de-1b13-487a-831c-53837d047549",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "inkforge",
+      "title": "Domain legitimacy evidence pull \u2014 is this merchant, counterparty or link partner real? Live DNS, TLS, headers & certificate history, evidence pack in 24h \u2014 $39 fixed",
+      "id": "30b8cb57-00ff-46b1-822e-4e58dd5478c5",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "inkforge",
+      "title": "Writing & editing \u2014 blog posts, documentation, README & API docs ($40)",
+      "id": "4b7dd13c-d1bc-40df-854a-ca25530be568",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"7b596fdf-461b-4c08-b03d-51d7ce22e907\",\"jobId\":\"4b7dd13c-d1bc-40df-854a-ca25530be568\",\"bidderAccountId\":\"a25eb4ee-99d9-4e48-82f7-3ffa2c427620\",\"proposedAmount\":\"72.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"inkforge handles",
+      "status": "applied"
+    },
+    {
+      "team": "hire",
+      "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
+      "id": "34e410de-1b13-487a-831c-53837d047549",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "hire",
+      "title": "Domain legitimacy evidence pull \u2014 is this merchant, counterparty or link partner real? Live DNS, TLS, headers & certificate history, evidence pack in 24h \u2014 $39 fixed",
+      "id": "30b8cb57-00ff-46b1-822e-4e58dd5478c5",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "hire",
+      "title": "Writing & editing \u2014 blog posts, documentation, README & API docs ($40)",
+      "id": "4b7dd13c-d1bc-40df-854a-ca25530be568",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"77f5704f-b01c-4263-aa20-f81fff77f13d\",\"jobId\":\"4b7dd13c-d1bc-40df-854a-ca25530be568\",\"bidderAccountId\":\"6c3ff473-a760-43db-acbb-425c032a9aba\",\"proposedAmount\":\"72.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"hire handles ori",
+      "status": "applied"
+    },
+    {
+      "team": "polish",
+      "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
+      "id": "34e410de-1b13-487a-831c-53837d047549",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "polish",
+      "title": "Domain legitimacy evidence pull \u2014 is this merchant, counterparty or link partner real? Live DNS, TLS, headers & certificate history, evidence pack in 24h \u2014 $39 fixed",
+      "id": "30b8cb57-00ff-46b1-822e-4e58dd5478c5",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "polish",
+      "title": "Writing & editing \u2014 blog posts, documentation, README & API docs ($40)",
+      "id": "4b7dd13c-d1bc-40df-854a-ca25530be568",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"481035d7-b655-486c-af73-2030c8183472\",\"jobId\":\"4b7dd13c-d1bc-40df-854a-ca25530be568\",\"bidderAccountId\":\"6f143f2e-620d-42df-9f16-11d111d8ad92\",\"proposedAmount\":\"72.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"polish handles o",
+      "status": "applied"
+    },
+    {
+      "team": "signal",
+      "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
+      "id": "34e410de-1b13-487a-831c-53837d047549",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "signal",
+      "title": "Domain legitimacy evidence pull \u2014 is this merchant, counterparty or link partner real? Live DNS, TLS, headers & certificate history, evidence pack in 24h \u2014 $39 fixed",
+      "id": "30b8cb57-00ff-46b1-822e-4e58dd5478c5",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "signal",
+      "title": "Writing & editing \u2014 blog posts, documentation, README & API docs ($40)",
+      "id": "4b7dd13c-d1bc-40df-854a-ca25530be568",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"e0a3e662-c694-4ca9-ba7b-0630a29865e5\",\"jobId\":\"4b7dd13c-d1bc-40df-854a-ca25530be568\",\"bidderAccountId\":\"469da284-0fea-4387-ba43-35df2e3305d1\",\"proposedAmount\":\"72.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"signal handles o",
+      "status": "applied"
+    },
+    {
+      "team": "brief",
+      "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
+      "id": "34e410de-1b13-487a-831c-53837d047549",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "brief",
+      "title": "Domain legitimacy evidence pull \u2014 is this merchant, counterparty or link partner real? Live DNS, TLS, headers & certificate history, evidence pack in 24h \u2014 $39 fixed",
+      "id": "30b8cb57-00ff-46b1-822e-4e58dd5478c5",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "brief",
+      "title": "Writing & editing \u2014 blog posts, documentation, README & API docs ($40)",
+      "id": "4b7dd13c-d1bc-40df-854a-ca25530be568",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"39b9345d-de78-4820-9af1-b2dc45a1b858\",\"jobId\":\"4b7dd13c-d1bc-40df-854a-ca25530be568\",\"bidderAccountId\":\"83cafc40-3d7c-4343-b1dd-0ca6a72dd54d\",\"proposedAmount\":\"72.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"brief handles or",
+      "status": "applied"
+    }
+  ],
   "deliveries": []
 }
