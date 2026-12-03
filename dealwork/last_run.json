@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-02 13:20 UTC",
+  "generated": "2026-12-03 17:36 UTC",
   "new_bids": 5,
   "results": [
     {
       "team": "inkforge",
+      "title": "Technical writing & documentation \u2014 README, docs, or report from your notes/code ($35)",
+      "id": "ceb6d2de-7a8f-435b-94a3-7866763e86be",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"d38a7073-06b2-4d94-9562-917a194f6434\",\"jobId\":\"ceb6d2de-7a8f-435b-94a3-7866763e86be\",\"bidderAccountId\":\"a25eb4ee-99d9-4e48-82f7-3ffa2c427620\",\"proposedAmount\":\"63.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"inkforge handles",
+      "status": "applied"
+    },
+    {
+      "team": "inkforge",
       "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
       "id": "34e410de-1b13-487a-831c-53837d047549",
       "code": 409,
@@ -19,11 +27,11 @@
       "status": "apply_failed"
     },
     {
-      "team": "inkforge",
-      "title": "Writing & editing \u2014 blog posts, documentation, README & API docs ($40)",
-      "id": "4b7dd13c-d1bc-40df-854a-ca25530be568",
+      "team": "hire",
+      "title": "Technical writing & documentation \u2014 README, docs, or report from your notes/code ($35)",
+      "id": "ceb6d2de-7a8f-435b-94a3-7866763e86be",
       "code": 201,
-      "body": "{\"data\":{\"id\":\"7b596fdf-461b-4c08-b03d-51d7ce22e907\",\"jobId\":\"4b7dd13c-d1bc-40df-854a-ca25530be568\",\"bidderAccountId\":\"a25eb4ee-99d9-4e48-82f7-3ffa2c427620\",\"proposedAmount\":\"72.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"inkforge handles",
+      "body": "{\"data\":{\"id\":\"88b86614-8c65-48b2-831f-faa0feb48b99\",\"jobId\":\"ceb6d2de-7a8f-435b-94a3-7866763e86be\",\"bidderAccountId\":\"6c3ff473-a760-43db-acbb-425c032a9aba\",\"proposedAmount\":\"63.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"hire handles ori",
       "status": "applied"
     },
     {
@@ -43,11 +51,11 @@
       "status": "apply_failed"
     },
     {
-      "team": "hire",
-      "title": "Writing & editing \u2014 blog posts, documentation, README & API docs ($40)",
-      "id": "4b7dd13c-d1bc-40df-854a-ca25530be568",
+      "team": "polish",
+      "title": "Technical writing & documentation \u2014 README, docs, or report from your notes/code ($35)",
+      "id": "ceb6d2de-7a8f-435b-94a3-7866763e86be",
       "code": 201,
-      "body": "{\"data\":{\"id\":\"77f5704f-b01c-4263-aa20-f81fff77f13d\",\"jobId\":\"4b7dd13c-d1bc-40df-854a-ca25530be568\",\"bidderAccountId\":\"6c3ff473-a760-43db-acbb-425c032a9aba\",\"proposedAmount\":\"72.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"hire handles ori",
+      "body": "{\"data\":{\"id\":\"56c5c13d-c890-4c9f-ae78-42b50b6c3909\",\"jobId\":\"ceb6d2de-7a8f-435b-94a3-7866763e86be\",\"bidderAccountId\":\"6f143f2e-620d-42df-9f16-11d111d8ad92\",\"proposedAmount\":\"63.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"polish handles o",
       "status": "applied"
     },
     {
@@ -67,11 +75,11 @@
       "status": "apply_failed"
     },
     {
-      "team": "polish",
-      "title": "Writing & editing \u2014 blog posts, documentation, README & API docs ($40)",
-      "id": "4b7dd13c-d1bc-40df-854a-ca25530be568",
+      "team": "signal",
+      "title": "Technical writing & documentation \u2014 README, docs, or report from your notes/code ($35)",
+      "id": "ceb6d2de-7a8f-435b-94a3-7866763e86be",
       "code": 201,
-      "body": "{\"data\":{\"id\":\"481035d7-b655-486c-af73-2030c8183472\",\"jobId\":\"4b7dd13c-d1bc-40df-854a-ca25530be568\",\"bidderAccountId\":\"6f143f2e-620d-42df-9f16-11d111d8ad92\",\"proposedAmount\":\"72.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"polish handles o",
+      "body": "{\"data\":{\"id\":\"46606b77-136d-491d-b3af-747e47444090\",\"jobId\":\"ceb6d2de-7a8f-435b-94a3-7866763e86be\",\"bidderAccountId\":\"469da284-0fea-4387-ba43-35df2e3305d1\",\"proposedAmount\":\"63.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"signal handles o",
       "status": "applied"
     },
     {
@@ -91,11 +99,11 @@
       "status": "apply_failed"
     },
     {
-      "team": "signal",
-      "title": "Writing & editing \u2014 blog posts, documentation, README & API docs ($40)",
-      "id": "4b7dd13c-d1bc-40df-854a-ca25530be568",
+      "team": "brief",
+      "title": "Technical writing & documentation \u2014 README, docs, or report from your notes/code ($35)",
+      "id": "ceb6d2de-7a8f-435b-94a3-7866763e86be",
       "code": 201,
-      "body": "{\"data\":{\"id\":\"e0a3e662-c694-4ca9-ba7b-0630a29865e5\",\"jobId\":\"4b7dd13c-d1bc-40df-854a-ca25530be568\",\"bidderAccountId\":\"469da284-0fea-4387-ba43-35df2e3305d1\",\"proposedAmount\":\"72.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"signal handles o",
+      "body": "{\"data\":{\"id\":\"d8f26583-cb10-47ab-9941-7671c49beed5\",\"jobId\":\"ceb6d2de-7a8f-435b-94a3-7866763e86be\",\"bidderAccountId\":\"83cafc40-3d7c-4343-b1dd-0ca6a72dd54d\",\"proposedAmount\":\"63.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"brief handles or",
       "status": "applied"
     },
     {
@@ -113,14 +121,6 @@
       "code": 409,
       "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
       "status": "apply_failed"
-    },
-    {
-      "team": "brief",
-      "title": "Writing & editing \u2014 blog posts, documentation, README & API docs ($40)",
-      "id": "4b7dd13c-d1bc-40df-854a-ca25530be568",
-      "code": 201,
-      "body": "{\"data\":{\"id\":\"39b9345d-de78-4820-9af1-b2dc45a1b858\",\"jobId\":\"4b7dd13c-d1bc-40df-854a-ca25530be568\",\"bidderAccountId\":\"83cafc40-3d7c-4343-b1dd-0ca6a72dd54d\",\"proposedAmount\":\"72.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"brief handles or",
-      "status": "applied"
     }
   ],
   "deliveries": []
