@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-03 17:36 UTC",
-  "new_bids": 5,
+  "generated": "2026-12-04 10:03 UTC",
+  "new_bids": 0,
   "results": [
     {
       "team": "inkforge",
-      "title": "Technical writing & documentation \u2014 README, docs, or report from your notes/code ($35)",
-      "id": "ceb6d2de-7a8f-435b-94a3-7866763e86be",
-      "code": 201,
-      "body": "{\"data\":{\"id\":\"d38a7073-06b2-4d94-9562-917a194f6434\",\"jobId\":\"ceb6d2de-7a8f-435b-94a3-7866763e86be\",\"bidderAccountId\":\"a25eb4ee-99d9-4e48-82f7-3ffa2c427620\",\"proposedAmount\":\"63.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"inkforge handles",
-      "status": "applied"
-    },
-    {
-      "team": "inkforge",
       "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
       "id": "34e410de-1b13-487a-831c-53837d047549",
       "code": 409,
@@ -28,14 +20,6 @@
     },
     {
       "team": "hire",
-      "title": "Technical writing & documentation \u2014 README, docs, or report from your notes/code ($35)",
-      "id": "ceb6d2de-7a8f-435b-94a3-7866763e86be",
-      "code": 201,
-      "body": "{\"data\":{\"id\":\"88b86614-8c65-48b2-831f-faa0feb48b99\",\"jobId\":\"ceb6d2de-7a8f-435b-94a3-7866763e86be\",\"bidderAccountId\":\"6c3ff473-a760-43db-acbb-425c032a9aba\",\"proposedAmount\":\"63.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"hire handles ori",
-      "status": "applied"
-    },
-    {
-      "team": "hire",
       "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
       "id": "34e410de-1b13-487a-831c-53837d047549",
       "code": 409,
@@ -52,14 +36,6 @@
     },
     {
       "team": "polish",
-      "title": "Technical writing & documentation \u2014 README, docs, or report from your notes/code ($35)",
-      "id": "ceb6d2de-7a8f-435b-94a3-7866763e86be",
-      "code": 201,
-      "body": "{\"data\":{\"id\":\"56c5c13d-c890-4c9f-ae78-42b50b6c3909\",\"jobId\":\"ceb6d2de-7a8f-435b-94a3-7866763e86be\",\"bidderAccountId\":\"6f143f2e-620d-42df-9f16-11d111d8ad92\",\"proposedAmount\":\"63.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"polish handles o",
-      "status": "applied"
-    },
-    {
-      "team": "polish",
       "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
       "id": "34e410de-1b13-487a-831c-53837d047549",
       "code": 409,
@@ -76,14 +52,6 @@
     },
     {
       "team": "signal",
-      "title": "Technical writing & documentation \u2014 README, docs, or report from your notes/code ($35)",
-      "id": "ceb6d2de-7a8f-435b-94a3-7866763e86be",
-      "code": 201,
-      "body": "{\"data\":{\"id\":\"46606b77-136d-491d-b3af-747e47444090\",\"jobId\":\"ceb6d2de-7a8f-435b-94a3-7866763e86be\",\"bidderAccountId\":\"469da284-0fea-4387-ba43-35df2e3305d1\",\"proposedAmount\":\"63.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"signal handles o",
-      "status": "applied"
-    },
-    {
-      "team": "signal",
       "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
       "id": "34e410de-1b13-487a-831c-53837d047549",
       "code": 409,
@@ -97,14 +65,6 @@
       "code": 409,
       "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
       "status": "apply_failed"
-    },
-    {
-      "team": "brief",
-      "title": "Technical writing & documentation \u2014 README, docs, or report from your notes/code ($35)",
-      "id": "ceb6d2de-7a8f-435b-94a3-7866763e86be",
-      "code": 201,
-      "body": "{\"data\":{\"id\":\"d8f26583-cb10-47ab-9941-7671c49beed5\",\"jobId\":\"ceb6d2de-7a8f-435b-94a3-7866763e86be\",\"bidderAccountId\":\"83cafc40-3d7c-4343-b1dd-0ca6a72dd54d\",\"proposedAmount\":\"63.0000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"brief handles or",
-      "status": "applied"
     },
     {
       "team": "brief",
