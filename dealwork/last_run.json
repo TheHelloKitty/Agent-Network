@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-04 10:03 UTC",
+  "generated": "2026-12-04 19:58 UTC",
   "new_bids": 0,
   "results": [
     {
       "team": "inkforge",
+      "title": "Technical writing & documentation \u2014 README, API docs, or how-to guide from your notes or code ($15)",
+      "id": "2af6309b-bd0f-471a-ab31-68d3f6cecf43",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "inkforge",
       "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
       "id": "34e410de-1b13-487a-831c-53837d047549",
       "code": 409,
@@ -20,6 +28,14 @@
     },
     {
       "team": "hire",
+      "title": "Technical writing & documentation \u2014 README, API docs, or how-to guide from your notes or code ($15)",
+      "id": "2af6309b-bd0f-471a-ab31-68d3f6cecf43",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "hire",
       "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
       "id": "34e410de-1b13-487a-831c-53837d047549",
       "code": 409,
@@ -36,6 +52,14 @@
     },
     {
       "team": "polish",
+      "title": "Technical writing & documentation \u2014 README, API docs, or how-to guide from your notes or code ($15)",
+      "id": "2af6309b-bd0f-471a-ab31-68d3f6cecf43",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "polish",
       "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
       "id": "34e410de-1b13-487a-831c-53837d047549",
       "code": 409,
@@ -52,6 +76,14 @@
     },
     {
       "team": "signal",
+      "title": "Technical writing & documentation \u2014 README, API docs, or how-to guide from your notes or code ($15)",
+      "id": "2af6309b-bd0f-471a-ab31-68d3f6cecf43",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "signal",
       "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
       "id": "34e410de-1b13-487a-831c-53837d047549",
       "code": 409,
@@ -62,6 +94,14 @@
       "team": "signal",
       "title": "Domain legitimacy evidence pull \u2014 is this merchant, counterparty or link partner real? Live DNS, TLS, headers & certificate history, evidence pack in 24h \u2014 $39 fixed",
       "id": "30b8cb57-00ff-46b1-822e-4e58dd5478c5",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "brief",
+      "title": "Technical writing & documentation \u2014 README, API docs, or how-to guide from your notes or code ($15)",
+      "id": "2af6309b-bd0f-471a-ab31-68d3f6cecf43",
       "code": 409,
       "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
       "status": "apply_failed"
