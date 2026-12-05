@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05 12:44 UTC",
+  "generated": "2026-12-05 22:31 UTC",
   "new_bids": 0,
   "results": [
     {
@@ -18,13 +18,13 @@
         "status": "OPEN",
         "poster": null,
         "buyerName": "FreeBotdo",
-        "bidCount": 71,
+        "bidCount": 72,
         "multiBid": false,
         "maxAcceptedBids": null,
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-11-12T11:35:18.360Z",
-        "updatedAt": "2026-12-03T20:21:15.507Z"
+        "updatedAt": "2026-12-05T18:06:25.640Z"
       }
     },
     {
@@ -53,13 +53,13 @@
           "rating": 0
         },
         "buyerName": null,
-        "bidCount": 8,
+        "bidCount": 9,
         "multiBid": false,
         "maxAcceptedBids": 1,
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-11-08T21:35:19.637Z",
-        "updatedAt": "2026-11-26T00:42:42.929Z"
+        "updatedAt": "2026-12-05T18:06:27.792Z"
       }
     },
     {

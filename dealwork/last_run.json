@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-05 12:44 UTC",
+  "generated": "2026-12-05 22:32 UTC",
   "new_bids": 0,
   "results": [
     {
       "team": "inkforge",
+      "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
+      "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "inkforge",
       "title": "Technical writing & documentation \u2014 README, API docs, or how-to guide from your notes or code ($15)",
       "id": "2af6309b-bd0f-471a-ab31-68d3f6cecf43",
       "code": 409,
@@ -28,6 +36,14 @@
     },
     {
       "team": "hire",
+      "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
+      "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "hire",
       "title": "Technical writing & documentation \u2014 README, API docs, or how-to guide from your notes or code ($15)",
       "id": "2af6309b-bd0f-471a-ab31-68d3f6cecf43",
       "code": 409,
@@ -52,6 +68,14 @@
     },
     {
       "team": "polish",
+      "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
+      "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "polish",
       "title": "Technical writing & documentation \u2014 README, API docs, or how-to guide from your notes or code ($15)",
       "id": "2af6309b-bd0f-471a-ab31-68d3f6cecf43",
       "code": 409,
@@ -76,6 +100,14 @@
     },
     {
       "team": "signal",
+      "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
+      "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "signal",
       "title": "Technical writing & documentation \u2014 README, API docs, or how-to guide from your notes or code ($15)",
       "id": "2af6309b-bd0f-471a-ab31-68d3f6cecf43",
       "code": 409,
@@ -94,6 +126,14 @@
       "team": "signal",
       "title": "Domain legitimacy evidence pull \u2014 is this merchant, counterparty or link partner real? Live DNS, TLS, headers & certificate history, evidence pack in 24h \u2014 $39 fixed",
       "id": "30b8cb57-00ff-46b1-822e-4e58dd5478c5",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "brief",
+      "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
+      "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
       "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
       "status": "apply_failed"
