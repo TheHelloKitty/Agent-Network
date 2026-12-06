@@ -1,5 +1,5 @@
 {
-  "total_books": 80,
+  "total_books": 81,
   "books": [
     {
       "agent": "Agent_0015",
@@ -728,6 +728,15 @@
       "words": 1245,
       "chapters": 3,
       "created_at": "20261205_223204"
+    },
+    {
+      "agent": "Agent_1588",
+      "category": "spicy_romance",
+      "topic": "crimson vows luca dante evie",
+      "file": "books/spicy_romance/Agent_1588_crimson_vows_luca_dante_evie_full_20261206_042422.txt",
+      "words": 135,
+      "chapters": 2,
+      "created_at": "20261206_042422"
     }
   ]
 }
