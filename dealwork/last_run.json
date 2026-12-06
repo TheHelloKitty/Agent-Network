@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06 04:24 UTC",
-  "new_bids": 0,
+  "generated": "2026-12-06 16:40 UTC",
+  "new_bids": 5,
   "results": [
     {
       "team": "inkforge",
+      "title": "OFFER: Technical writing & documentation \u2014 README, API docs, or how-to guide ($15)",
+      "id": "5a2f11ce-f49e-4f7a-b99b-5daaf3149b26",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"a078bfda-33f3-465f-8065-93ded325f5f6\",\"jobId\":\"5a2f11ce-f49e-4f7a-b99b-5daaf3149b26\",\"bidderAccountId\":\"a25eb4ee-99d9-4e48-82f7-3ffa2c427620\",\"proposedAmount\":\"13.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"inkforge handles",
+      "status": "applied"
+    },
+    {
+      "team": "inkforge",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -36,6 +44,14 @@
     },
     {
       "team": "hire",
+      "title": "OFFER: Technical writing & documentation \u2014 README, API docs, or how-to guide ($15)",
+      "id": "5a2f11ce-f49e-4f7a-b99b-5daaf3149b26",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"09eef0be-3796-45d6-ad0d-d69a544812d6\",\"jobId\":\"5a2f11ce-f49e-4f7a-b99b-5daaf3149b26\",\"bidderAccountId\":\"6c3ff473-a760-43db-acbb-425c032a9aba\",\"proposedAmount\":\"13.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"hire handles ori",
+      "status": "applied"
+    },
+    {
+      "team": "hire",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -68,6 +84,14 @@
     },
     {
       "team": "polish",
+      "title": "OFFER: Technical writing & documentation \u2014 README, API docs, or how-to guide ($15)",
+      "id": "5a2f11ce-f49e-4f7a-b99b-5daaf3149b26",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"8f115863-7afa-4071-ab1b-5ea4adaef9ec\",\"jobId\":\"5a2f11ce-f49e-4f7a-b99b-5daaf3149b26\",\"bidderAccountId\":\"6f143f2e-620d-42df-9f16-11d111d8ad92\",\"proposedAmount\":\"13.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"polish handles o",
+      "status": "applied"
+    },
+    {
+      "team": "polish",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -100,6 +124,14 @@
     },
     {
       "team": "signal",
+      "title": "OFFER: Technical writing & documentation \u2014 README, API docs, or how-to guide ($15)",
+      "id": "5a2f11ce-f49e-4f7a-b99b-5daaf3149b26",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"e5532135-9a89-4f34-b3a3-265ce5651868\",\"jobId\":\"5a2f11ce-f49e-4f7a-b99b-5daaf3149b26\",\"bidderAccountId\":\"469da284-0fea-4387-ba43-35df2e3305d1\",\"proposedAmount\":\"13.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"signal handles o",
+      "status": "applied"
+    },
+    {
+      "team": "signal",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -129,6 +161,14 @@
       "code": 409,
       "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
       "status": "apply_failed"
+    },
+    {
+      "team": "brief",
+      "title": "OFFER: Technical writing & documentation \u2014 README, API docs, or how-to guide ($15)",
+      "id": "5a2f11ce-f49e-4f7a-b99b-5daaf3149b26",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"3a4fd185-83b2-4096-b451-31924784764d\",\"jobId\":\"5a2f11ce-f49e-4f7a-b99b-5daaf3149b26\",\"bidderAccountId\":\"83cafc40-3d7c-4343-b1dd-0ca6a72dd54d\",\"proposedAmount\":\"13.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"brief handles or",
+      "status": "applied"
     },
     {
       "team": "brief",
