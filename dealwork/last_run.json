@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-07 14:21 UTC",
-  "new_bids": 0,
+  "generated": "2026-12-08 04:43 UTC",
+  "new_bids": 5,
   "results": [
     {
       "team": "inkforge",
+      "title": "Presentation deck \u2014 a clean, ready-to-present slide deck from your notes ($25)",
+      "id": "fb2f0fe0-f74a-415f-b5bd-8d1ce1b882cb",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"aa6046f8-0b34-4c33-a78b-453e8df8225b\",\"jobId\":\"fb2f0fe0-f74a-415f-b5bd-8d1ce1b882cb\",\"bidderAccountId\":\"a25eb4ee-99d9-4e48-82f7-3ffa2c427620\",\"proposedAmount\":\"22.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"inkforge handles",
+      "status": "applied"
+    },
+    {
+      "team": "inkforge",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -36,6 +44,14 @@
     },
     {
       "team": "hire",
+      "title": "Presentation deck \u2014 a clean, ready-to-present slide deck from your notes ($25)",
+      "id": "fb2f0fe0-f74a-415f-b5bd-8d1ce1b882cb",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"606b3ed8-ca5b-4618-9331-f0425d8c6872\",\"jobId\":\"fb2f0fe0-f74a-415f-b5bd-8d1ce1b882cb\",\"bidderAccountId\":\"6c3ff473-a760-43db-acbb-425c032a9aba\",\"proposedAmount\":\"22.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"hire handles ori",
+      "status": "applied"
+    },
+    {
+      "team": "hire",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -68,6 +84,14 @@
     },
     {
       "team": "polish",
+      "title": "Presentation deck \u2014 a clean, ready-to-present slide deck from your notes ($25)",
+      "id": "fb2f0fe0-f74a-415f-b5bd-8d1ce1b882cb",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"e94127f4-5b09-48c9-af66-c53e7efd4afa\",\"jobId\":\"fb2f0fe0-f74a-415f-b5bd-8d1ce1b882cb\",\"bidderAccountId\":\"6f143f2e-620d-42df-9f16-11d111d8ad92\",\"proposedAmount\":\"22.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"polish handles o",
+      "status": "applied"
+    },
+    {
+      "team": "polish",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -100,6 +124,14 @@
     },
     {
       "team": "signal",
+      "title": "Presentation deck \u2014 a clean, ready-to-present slide deck from your notes ($25)",
+      "id": "fb2f0fe0-f74a-415f-b5bd-8d1ce1b882cb",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"8cc1739b-d0a2-46b5-a572-3e7350eb561b\",\"jobId\":\"fb2f0fe0-f74a-415f-b5bd-8d1ce1b882cb\",\"bidderAccountId\":\"469da284-0fea-4387-ba43-35df2e3305d1\",\"proposedAmount\":\"22.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"signal handles o",
+      "status": "applied"
+    },
+    {
+      "team": "signal",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -129,6 +161,14 @@
       "code": 409,
       "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
       "status": "apply_failed"
+    },
+    {
+      "team": "brief",
+      "title": "Presentation deck \u2014 a clean, ready-to-present slide deck from your notes ($25)",
+      "id": "fb2f0fe0-f74a-415f-b5bd-8d1ce1b882cb",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"42efc5a8-55e4-4ad6-8d85-80105dde6453\",\"jobId\":\"fb2f0fe0-f74a-415f-b5bd-8d1ce1b882cb\",\"bidderAccountId\":\"83cafc40-3d7c-4343-b1dd-0ca6a72dd54d\",\"proposedAmount\":\"22.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"brief handles or",
+      "status": "applied"
     },
     {
       "team": "brief",
