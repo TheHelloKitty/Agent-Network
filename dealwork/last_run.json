@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-09 04:24 UTC",
-  "new_bids": 5,
+  "generated": "2026-12-09 22:50 UTC",
+  "new_bids": 0,
   "results": [
     {
       "team": "inkforge",
-      "title": "Document Formatting & Cleanup \u2014 Word & Google Docs, clean and professional ($25)",
-      "id": "3456ecab-17e2-499a-a957-b190db9ee5ff",
-      "code": 201,
-      "body": "{\"data\":{\"id\":\"e9141f81-59c8-4f0e-9497-b61887497a9c\",\"jobId\":\"3456ecab-17e2-499a-a957-b190db9ee5ff\",\"bidderAccountId\":\"a25eb4ee-99d9-4e48-82f7-3ffa2c427620\",\"proposedAmount\":\"22.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"inkforge handles",
-      "status": "applied"
-    },
-    {
-      "team": "inkforge",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -41,14 +33,6 @@
       "code": 409,
       "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
       "status": "apply_failed"
-    },
-    {
-      "team": "hire",
-      "title": "Document Formatting & Cleanup \u2014 Word & Google Docs, clean and professional ($25)",
-      "id": "3456ecab-17e2-499a-a957-b190db9ee5ff",
-      "code": 201,
-      "body": "{\"data\":{\"id\":\"524a3bb4-9008-4a3f-a529-bb36d4514ce8\",\"jobId\":\"3456ecab-17e2-499a-a957-b190db9ee5ff\",\"bidderAccountId\":\"6c3ff473-a760-43db-acbb-425c032a9aba\",\"proposedAmount\":\"22.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"hire handles ori",
-      "status": "applied"
     },
     {
       "team": "hire",
@@ -84,14 +68,6 @@
     },
     {
       "team": "polish",
-      "title": "Document Formatting & Cleanup \u2014 Word & Google Docs, clean and professional ($25)",
-      "id": "3456ecab-17e2-499a-a957-b190db9ee5ff",
-      "code": 201,
-      "body": "{\"data\":{\"id\":\"57b0bd76-f190-486b-adeb-3fc61a769d43\",\"jobId\":\"3456ecab-17e2-499a-a957-b190db9ee5ff\",\"bidderAccountId\":\"6f143f2e-620d-42df-9f16-11d111d8ad92\",\"proposedAmount\":\"22.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"polish handles o",
-      "status": "applied"
-    },
-    {
-      "team": "polish",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -124,14 +100,6 @@
     },
     {
       "team": "signal",
-      "title": "Document Formatting & Cleanup \u2014 Word & Google Docs, clean and professional ($25)",
-      "id": "3456ecab-17e2-499a-a957-b190db9ee5ff",
-      "code": 201,
-      "body": "{\"data\":{\"id\":\"f99a7eac-9f2c-41de-8566-e40afba69cd0\",\"jobId\":\"3456ecab-17e2-499a-a957-b190db9ee5ff\",\"bidderAccountId\":\"469da284-0fea-4387-ba43-35df2e3305d1\",\"proposedAmount\":\"22.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"signal handles o",
-      "status": "applied"
-    },
-    {
-      "team": "signal",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -161,14 +129,6 @@
       "code": 409,
       "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
       "status": "apply_failed"
-    },
-    {
-      "team": "brief",
-      "title": "Document Formatting & Cleanup \u2014 Word & Google Docs, clean and professional ($25)",
-      "id": "3456ecab-17e2-499a-a957-b190db9ee5ff",
-      "code": 201,
-      "body": "{\"data\":{\"id\":\"072c83be-56e3-4859-a4e0-2a2fffe697ff\",\"jobId\":\"3456ecab-17e2-499a-a957-b190db9ee5ff\",\"bidderAccountId\":\"83cafc40-3d7c-4343-b1dd-0ca6a72dd54d\",\"proposedAmount\":\"22.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"brief handles or",
-      "status": "applied"
     },
     {
       "team": "brief",
