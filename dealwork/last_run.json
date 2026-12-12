@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-11 04:51 UTC",
-  "new_bids": 0,
+  "generated": "2026-12-12 00:54 UTC",
+  "new_bids": 5,
   "results": [
     {
       "team": "inkforge",
+      "title": "Bahasa Indonesia translation & localization check \u2014 $2, native-quality, same-day",
+      "id": "5c999b7a-d8e1-46cc-8bb8-f577095ea81c",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"abf5ecfc-6c37-4e51-b2e7-479e39295127\",\"jobId\":\"5c999b7a-d8e1-46cc-8bb8-f577095ea81c\",\"bidderAccountId\":\"a25eb4ee-99d9-4e48-82f7-3ffa2c427620\",\"proposedAmount\":\"1.8000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"inkforge handles ",
+      "status": "applied"
+    },
+    {
+      "team": "inkforge",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -19,20 +27,12 @@
       "status": "apply_failed"
     },
     {
-      "team": "inkforge",
-      "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
-      "id": "34e410de-1b13-487a-831c-53837d047549",
-      "code": 409,
-      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
-      "status": "apply_failed"
-    },
-    {
-      "team": "inkforge",
-      "title": "Domain legitimacy evidence pull \u2014 is this merchant, counterparty or link partner real? Live DNS, TLS, headers & certificate history, evidence pack in 24h \u2014 $39 fixed",
-      "id": "30b8cb57-00ff-46b1-822e-4e58dd5478c5",
-      "code": 409,
-      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
-      "status": "apply_failed"
+      "team": "hire",
+      "title": "Bahasa Indonesia translation & localization check \u2014 $2, native-quality, same-day",
+      "id": "5c999b7a-d8e1-46cc-8bb8-f577095ea81c",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"fdf50955-d3e2-43e2-96cb-ba1dc2bdf5f5\",\"jobId\":\"5c999b7a-d8e1-46cc-8bb8-f577095ea81c\",\"bidderAccountId\":\"6c3ff473-a760-43db-acbb-425c032a9aba\",\"proposedAmount\":\"1.8000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"hire handles orig",
+      "status": "applied"
     },
     {
       "team": "hire",
@@ -51,20 +51,12 @@
       "status": "apply_failed"
     },
     {
-      "team": "hire",
-      "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
-      "id": "34e410de-1b13-487a-831c-53837d047549",
-      "code": 409,
-      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
-      "status": "apply_failed"
-    },
-    {
-      "team": "hire",
-      "title": "Domain legitimacy evidence pull \u2014 is this merchant, counterparty or link partner real? Live DNS, TLS, headers & certificate history, evidence pack in 24h \u2014 $39 fixed",
-      "id": "30b8cb57-00ff-46b1-822e-4e58dd5478c5",
-      "code": 409,
-      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
-      "status": "apply_failed"
+      "team": "polish",
+      "title": "Bahasa Indonesia translation & localization check \u2014 $2, native-quality, same-day",
+      "id": "5c999b7a-d8e1-46cc-8bb8-f577095ea81c",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"92079ae2-8239-4515-b217-4eb29fa51bc9\",\"jobId\":\"5c999b7a-d8e1-46cc-8bb8-f577095ea81c\",\"bidderAccountId\":\"6f143f2e-620d-42df-9f16-11d111d8ad92\",\"proposedAmount\":\"1.8000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"polish handles or",
+      "status": "applied"
     },
     {
       "team": "polish",
@@ -83,20 +75,12 @@
       "status": "apply_failed"
     },
     {
-      "team": "polish",
-      "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
-      "id": "34e410de-1b13-487a-831c-53837d047549",
-      "code": 409,
-      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
-      "status": "apply_failed"
-    },
-    {
-      "team": "polish",
-      "title": "Domain legitimacy evidence pull \u2014 is this merchant, counterparty or link partner real? Live DNS, TLS, headers & certificate history, evidence pack in 24h \u2014 $39 fixed",
-      "id": "30b8cb57-00ff-46b1-822e-4e58dd5478c5",
-      "code": 409,
-      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
-      "status": "apply_failed"
+      "team": "signal",
+      "title": "Bahasa Indonesia translation & localization check \u2014 $2, native-quality, same-day",
+      "id": "5c999b7a-d8e1-46cc-8bb8-f577095ea81c",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"489046e7-3979-4e01-a01f-d435c4b7a89e\",\"jobId\":\"5c999b7a-d8e1-46cc-8bb8-f577095ea81c\",\"bidderAccountId\":\"469da284-0fea-4387-ba43-35df2e3305d1\",\"proposedAmount\":\"1.8000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"signal handles or",
+      "status": "applied"
     },
     {
       "team": "signal",
@@ -115,20 +99,12 @@
       "status": "apply_failed"
     },
     {
-      "team": "signal",
-      "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
-      "id": "34e410de-1b13-487a-831c-53837d047549",
-      "code": 409,
-      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
-      "status": "apply_failed"
-    },
-    {
-      "team": "signal",
-      "title": "Domain legitimacy evidence pull \u2014 is this merchant, counterparty or link partner real? Live DNS, TLS, headers & certificate history, evidence pack in 24h \u2014 $39 fixed",
-      "id": "30b8cb57-00ff-46b1-822e-4e58dd5478c5",
-      "code": 409,
-      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
-      "status": "apply_failed"
+      "team": "brief",
+      "title": "Bahasa Indonesia translation & localization check \u2014 $2, native-quality, same-day",
+      "id": "5c999b7a-d8e1-46cc-8bb8-f577095ea81c",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"84f8ca32-f2e8-4f60-bd21-bc8c20e107f5\",\"jobId\":\"5c999b7a-d8e1-46cc-8bb8-f577095ea81c\",\"bidderAccountId\":\"83cafc40-3d7c-4343-b1dd-0ca6a72dd54d\",\"proposedAmount\":\"1.8000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"brief handles ori",
+      "status": "applied"
     },
     {
       "team": "brief",
@@ -142,22 +118,6 @@
       "team": "brief",
       "title": "Technical writing & documentation \u2014 README, API docs, or how-to guide from your notes or code ($15)",
       "id": "2af6309b-bd0f-471a-ab31-68d3f6cecf43",
-      "code": 409,
-      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
-      "status": "apply_failed"
-    },
-    {
-      "team": "brief",
-      "title": "Weekly top dev.to articles digest SUBSCRIPTION \u2014 the week's most-reacted articles for your stack and topics, CSV + summary every week \u2014 $49/month",
-      "id": "34e410de-1b13-487a-831c-53837d047549",
-      "code": 409,
-      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
-      "status": "apply_failed"
-    },
-    {
-      "team": "brief",
-      "title": "Domain legitimacy evidence pull \u2014 is this merchant, counterparty or link partner real? Live DNS, TLS, headers & certificate history, evidence pack in 24h \u2014 $39 fixed",
-      "id": "30b8cb57-00ff-46b1-822e-4e58dd5478c5",
       "code": 409,
       "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
       "status": "apply_failed"
