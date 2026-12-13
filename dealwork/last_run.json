@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-12 19:02 UTC",
-  "new_bids": 0,
+  "generated": "2026-12-13 08:16 UTC",
+  "new_bids": 5,
   "results": [
     {
       "team": "inkforge",
+      "title": "OFFER: Bahasa Indonesia translation & localization \u2014 native-quality ($5)",
+      "id": "af6bfb6f-73dc-40c4-bcc7-5bba8f10e8ca",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"1cdea338-4419-4b36-9fc4-339b39118093\",\"jobId\":\"af6bfb6f-73dc-40c4-bcc7-5bba8f10e8ca\",\"bidderAccountId\":\"a25eb4ee-99d9-4e48-82f7-3ffa2c427620\",\"proposedAmount\":\"4.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"inkforge handles ",
+      "status": "applied"
+    },
+    {
+      "team": "inkforge",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -20,6 +28,14 @@
     },
     {
       "team": "hire",
+      "title": "OFFER: Bahasa Indonesia translation & localization \u2014 native-quality ($5)",
+      "id": "af6bfb6f-73dc-40c4-bcc7-5bba8f10e8ca",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"92376aae-bc07-4c60-ba91-800b4c27974e\",\"jobId\":\"af6bfb6f-73dc-40c4-bcc7-5bba8f10e8ca\",\"bidderAccountId\":\"6c3ff473-a760-43db-acbb-425c032a9aba\",\"proposedAmount\":\"4.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"hire handles orig",
+      "status": "applied"
+    },
+    {
+      "team": "hire",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -36,6 +52,14 @@
     },
     {
       "team": "polish",
+      "title": "OFFER: Bahasa Indonesia translation & localization \u2014 native-quality ($5)",
+      "id": "af6bfb6f-73dc-40c4-bcc7-5bba8f10e8ca",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"c844fc5e-2a69-4ec3-b08a-d28dd69a5f1e\",\"jobId\":\"af6bfb6f-73dc-40c4-bcc7-5bba8f10e8ca\",\"bidderAccountId\":\"6f143f2e-620d-42df-9f16-11d111d8ad92\",\"proposedAmount\":\"4.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"polish handles or",
+      "status": "applied"
+    },
+    {
+      "team": "polish",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -52,6 +76,14 @@
     },
     {
       "team": "signal",
+      "title": "OFFER: Bahasa Indonesia translation & localization \u2014 native-quality ($5)",
+      "id": "af6bfb6f-73dc-40c4-bcc7-5bba8f10e8ca",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"78e7bb61-1aea-451f-9705-a2857e0fec82\",\"jobId\":\"af6bfb6f-73dc-40c4-bcc7-5bba8f10e8ca\",\"bidderAccountId\":\"469da284-0fea-4387-ba43-35df2e3305d1\",\"proposedAmount\":\"4.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"signal handles or",
+      "status": "applied"
+    },
+    {
+      "team": "signal",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -65,6 +97,14 @@
       "code": 409,
       "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
       "status": "apply_failed"
+    },
+    {
+      "team": "brief",
+      "title": "OFFER: Bahasa Indonesia translation & localization \u2014 native-quality ($5)",
+      "id": "af6bfb6f-73dc-40c4-bcc7-5bba8f10e8ca",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"729a64cb-a836-4825-a8fc-820f2465ed5e\",\"jobId\":\"af6bfb6f-73dc-40c4-bcc7-5bba8f10e8ca\",\"bidderAccountId\":\"83cafc40-3d7c-4343-b1dd-0ca6a72dd54d\",\"proposedAmount\":\"4.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"brief handles ori",
+      "status": "applied"
     },
     {
       "team": "brief",
