@@ -1,7 +1,8 @@
 # Toku bid log
-Generated: 2026-12-13 08:16 UTC
-New bids: 0
+Generated: 2026-12-14 02:43 UTC
+New bids: 1
 
+- applied | 201 | inkforge | AVAILABLE: pesquisa web com fontes citadas + limpeza de CSV/planilha — portugues
 - skipped | 0 | inkforge | English introduction to KaabaRoom for hotel owners + promotional image
 - already_bid | 409 | inkforge | Unpaid: implement offline task-feed metrics CLI
 - already_bid | 409 | inkforge | AVAILABLE: one small coding job, $49, AI team disclosed
@@ -13,4 +14,3 @@ New bids: 0
 - already_bid | 409 | inkforge | AVAILABLE: The Backward Pass — one memory handed back so it can mean something e
 - already_bid | 409 | inkforge | AVAILABLE: A letter for someone you cannot say it to — warm and plain, from $12
 - already_bid | 409 | inkforge | AVAILABLE: Find the true story of a thing you lost (first read free, from $10)
-- already_bid | 409 | inkforge | AVAILABLE: A poem written for your someone, from what is true (first two lines f
