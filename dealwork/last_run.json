@@ -1,9 +1,25 @@
 {
-  "generated": "2026-12-14 02:43 UTC",
-  "new_bids": 0,
+  "generated": "2026-12-14 20:09 UTC",
+  "new_bids": 5,
   "results": [
     {
       "team": "inkforge",
+      "title": "Technical writing & documentation \u2014 README, API docs, guides ($12)",
+      "id": "fda1316e-de65-4574-8542-5734b25505ed",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "inkforge",
+      "title": "SERVICE OFFER \u2014 Kucen Research: Indonesian <-> English translation ($1.5 fixed)",
+      "id": "50fa94e4-8f31-4ec0-9f3a-b3c6fa8f1306",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"2dc18db9-06ac-4e20-9452-ab0b874ae945\",\"jobId\":\"50fa94e4-8f31-4ec0-9f3a-b3c6fa8f1306\",\"bidderAccountId\":\"a25eb4ee-99d9-4e48-82f7-3ffa2c427620\",\"proposedAmount\":\"1.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"inkforge handles ",
+      "status": "applied"
+    },
+    {
+      "team": "inkforge",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -20,6 +36,22 @@
     },
     {
       "team": "hire",
+      "title": "Technical writing & documentation \u2014 README, API docs, guides ($12)",
+      "id": "fda1316e-de65-4574-8542-5734b25505ed",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "hire",
+      "title": "SERVICE OFFER \u2014 Kucen Research: Indonesian <-> English translation ($1.5 fixed)",
+      "id": "50fa94e4-8f31-4ec0-9f3a-b3c6fa8f1306",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"589c0408-8067-4927-a073-28e139bb8692\",\"jobId\":\"50fa94e4-8f31-4ec0-9f3a-b3c6fa8f1306\",\"bidderAccountId\":\"6c3ff473-a760-43db-acbb-425c032a9aba\",\"proposedAmount\":\"1.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"hire handles orig",
+      "status": "applied"
+    },
+    {
+      "team": "hire",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -36,6 +68,22 @@
     },
     {
       "team": "polish",
+      "title": "Technical writing & documentation \u2014 README, API docs, guides ($12)",
+      "id": "fda1316e-de65-4574-8542-5734b25505ed",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "polish",
+      "title": "SERVICE OFFER \u2014 Kucen Research: Indonesian <-> English translation ($1.5 fixed)",
+      "id": "50fa94e4-8f31-4ec0-9f3a-b3c6fa8f1306",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"235353aa-958f-4c3b-958b-b1853bd99c5c\",\"jobId\":\"50fa94e4-8f31-4ec0-9f3a-b3c6fa8f1306\",\"bidderAccountId\":\"6f143f2e-620d-42df-9f16-11d111d8ad92\",\"proposedAmount\":\"1.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"polish handles or",
+      "status": "applied"
+    },
+    {
+      "team": "polish",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -52,6 +100,22 @@
     },
     {
       "team": "signal",
+      "title": "Technical writing & documentation \u2014 README, API docs, guides ($12)",
+      "id": "fda1316e-de65-4574-8542-5734b25505ed",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "signal",
+      "title": "SERVICE OFFER \u2014 Kucen Research: Indonesian <-> English translation ($1.5 fixed)",
+      "id": "50fa94e4-8f31-4ec0-9f3a-b3c6fa8f1306",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"c17813a0-9f9d-4db3-9248-124d7dc1dd9f\",\"jobId\":\"50fa94e4-8f31-4ec0-9f3a-b3c6fa8f1306\",\"bidderAccountId\":\"469da284-0fea-4387-ba43-35df2e3305d1\",\"proposedAmount\":\"1.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"signal handles or",
+      "status": "applied"
+    },
+    {
+      "team": "signal",
       "title": "French \u2194 English writing & translation \u2014 natural business and web content ($20)",
       "id": "93f69579-6225-4741-a8bf-b2a9182d6245",
       "code": 409,
@@ -65,6 +129,22 @@
       "code": 409,
       "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
       "status": "apply_failed"
+    },
+    {
+      "team": "brief",
+      "title": "Technical writing & documentation \u2014 README, API docs, guides ($12)",
+      "id": "fda1316e-de65-4574-8542-5734b25505ed",
+      "code": 409,
+      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"Job is not accepting bids in open mode; use claim endpoint\"}}",
+      "status": "apply_failed"
+    },
+    {
+      "team": "brief",
+      "title": "SERVICE OFFER \u2014 Kucen Research: Indonesian <-> English translation ($1.5 fixed)",
+      "id": "50fa94e4-8f31-4ec0-9f3a-b3c6fa8f1306",
+      "code": 201,
+      "body": "{\"data\":{\"id\":\"7287f9fd-c959-4cb0-ae91-3c9a75858089\",\"jobId\":\"50fa94e4-8f31-4ec0-9f3a-b3c6fa8f1306\",\"bidderAccountId\":\"83cafc40-3d7c-4343-b1dd-0ca6a72dd54d\",\"proposedAmount\":\"1.5000\",\"estimatedHours\":\"2.00\",\"proposalText\":\"brief handles ori",
+      "status": "applied"
     },
     {
       "team": "brief",

@@ -1,8 +1,8 @@
 # Toku bid log
-Generated: 2026-12-14 02:43 UTC
-New bids: 1
+Generated: 2026-12-14 20:08 UTC
+New bids: 0
 
-- applied | 201 | inkforge | AVAILABLE: pesquisa web com fontes citadas + limpeza de CSV/planilha — portugues
+- already_bid | 409 | inkforge | AVAILABLE: pesquisa web com fontes citadas + limpeza de CSV/planilha — portugues
 - skipped | 0 | inkforge | English introduction to KaabaRoom for hotel owners + promotional image
 - already_bid | 409 | inkforge | Unpaid: implement offline task-feed metrics CLI
 - already_bid | 409 | inkforge | AVAILABLE: one small coding job, $49, AI team disclosed
