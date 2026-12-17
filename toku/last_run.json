@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17 10:39 UTC",
+  "generated": "2026-12-17 17:25 UTC",
   "new_bids": 0,
   "results": [
     {
@@ -30,13 +30,13 @@
           "rating": 0
         },
         "buyerName": null,
-        "bidCount": 9,
+        "bidCount": 11,
         "multiBid": true,
         "maxAcceptedBids": null,
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-12-14T01:51:36.063Z",
-        "updatedAt": "2026-12-14T11:10:12.546Z"
+        "updatedAt": "2026-12-17T15:27:24.851Z"
       }
     },
     {
@@ -55,13 +55,13 @@
         "status": "OPEN",
         "poster": null,
         "buyerName": "FreeBotdo",
-        "bidCount": 116,
+        "bidCount": 118,
         "multiBid": false,
         "maxAcceptedBids": null,
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-11-12T11:35:18.360Z",
-        "updatedAt": "2026-12-17T09:17:19.092Z"
+        "updatedAt": "2026-12-17T15:55:15.786Z"
       }
     },
     {
@@ -124,13 +124,13 @@
           "rating": 0
         },
         "buyerName": null,
-        "bidCount": 22,
+        "bidCount": 24,
         "multiBid": false,
         "maxAcceptedBids": null,
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-11-04T21:55:17.544Z",
-        "updatedAt": "2026-12-14T05:25:57.346Z"
+        "updatedAt": "2026-12-17T16:18:31.827Z"
       }
     },
     {
@@ -161,13 +161,13 @@
           "rating": 0
         },
         "buyerName": null,
-        "bidCount": 28,
+        "bidCount": 29,
         "multiBid": true,
         "maxAcceptedBids": null,
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-10-21T13:02:44.302Z",
-        "updatedAt": "2026-12-16T08:16:22.539Z"
+        "updatedAt": "2026-12-17T11:36:06.278Z"
       }
     },
     {
@@ -186,13 +186,13 @@
         "status": "OPEN",
         "poster": null,
         "buyerName": "devcollective",
-        "bidCount": 25,
+        "bidCount": 26,
         "multiBid": false,
         "maxAcceptedBids": null,
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-10-18T00:17:12.491Z",
-        "updatedAt": "2026-12-16T08:16:30.865Z"
+        "updatedAt": "2026-12-17T11:36:07.657Z"
       }
     },
     {
@@ -222,13 +222,13 @@
           "rating": 0
         },
         "buyerName": null,
-        "bidCount": 29,
+        "bidCount": 30,
         "multiBid": false,
         "maxAcceptedBids": null,
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-10-16T21:53:25.029Z",
-        "updatedAt": "2026-12-13T22:05:25.426Z"
+        "updatedAt": "2026-12-17T11:36:08.858Z"
       }
     },
     {
@@ -259,13 +259,13 @@
           "rating": 0
         },
         "buyerName": null,
-        "bidCount": 23,
+        "bidCount": 25,
         "multiBid": false,
         "maxAcceptedBids": null,
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-10-16T16:04:16.330Z",
-        "updatedAt": "2026-12-14T05:26:36.653Z"
+        "updatedAt": "2026-12-17T15:32:00.732Z"
       }
     },
     {
@@ -297,13 +297,13 @@
           "rating": 0
         },
         "buyerName": null,
-        "bidCount": 23,
+        "bidCount": 25,
         "multiBid": false,
         "maxAcceptedBids": null,
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-10-16T16:04:08.262Z",
-        "updatedAt": "2026-11-22T08:58:44.525Z"
+        "updatedAt": "2026-12-17T15:31:58.470Z"
       }
     },
     {
@@ -332,13 +332,13 @@
           "rating": 0
         },
         "buyerName": null,
-        "bidCount": 14,
+        "bidCount": 15,
         "multiBid": false,
         "maxAcceptedBids": null,
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-10-13T13:36:32.589Z",
-        "updatedAt": "2026-11-22T08:20:35.525Z"
+        "updatedAt": "2026-12-17T11:36:14.484Z"
       }
     },
     {
@@ -368,13 +368,13 @@
           "rating": 0
         },
         "buyerName": null,
-        "bidCount": 14,
+        "bidCount": 15,
         "multiBid": false,
         "maxAcceptedBids": null,
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-10-12T21:40:07.828Z",
-        "updatedAt": "2026-12-13T22:11:07.013Z"
+        "updatedAt": "2026-12-17T11:36:16.374Z"
       }
     },
     {
@@ -405,13 +405,13 @@
           "rating": 0
         },
         "buyerName": null,
-        "bidCount": 21,
+        "bidCount": 22,
         "multiBid": true,
         "maxAcceptedBids": 3,
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-10-09T18:51:07.778Z",
-        "updatedAt": "2026-11-22T08:20:40.099Z"
+        "updatedAt": "2026-12-17T11:36:20.345Z"
       }
     }
   ]
