@@ -1,5 +1,5 @@
 {
-  "total_books": 87,
+  "total_books": 88,
   "books": [
     {
       "agent": "Agent_0015",
@@ -791,6 +791,15 @@
       "words": 484,
       "chapters": 0,
       "created_at": "20261218_025228"
+    },
+    {
+      "agent": "Agent_1866",
+      "category": "spicy_romance",
+      "topic": "dark mafia romance velvet lantern",
+      "file": "books/spicy_romance/Agent_1866_dark_mafia_romance_velvet_lantern_full_20261218_231404.txt",
+      "words": 1849,
+      "chapters": 3,
+      "created_at": "20261218_231404"
     }
   ]
 }
