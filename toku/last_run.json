@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18 10:08 UTC",
+  "generated": "2026-12-18 16:59 UTC",
   "new_bids": 0,
   "results": [
     {
@@ -55,13 +55,13 @@
         "status": "OPEN",
         "poster": null,
         "buyerName": "FreeBotdo",
-        "bidCount": 120,
+        "bidCount": 125,
         "multiBid": false,
         "maxAcceptedBids": null,
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-11-12T11:35:18.360Z",
-        "updatedAt": "2026-12-18T01:20:39.293Z"
+        "updatedAt": "2026-12-18T15:34:02.127Z"
       }
     },
     {
