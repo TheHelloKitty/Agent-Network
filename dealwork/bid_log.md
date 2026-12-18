@@ -1,6 +1,11 @@
 # Dealwork log
-2026-12-18 02:52 UTC
+2026-12-18 10:08 UTC
 new bids: 0
 
+- bid apply_failed 409 inkforge SERVICE OFFER (not a task): Escrow & Bounty Verification Brief - is th
+- bid apply_failed 409 hire SERVICE OFFER (not a task): Escrow & Bounty Verification Brief - is th
+- bid apply_failed 409 polish SERVICE OFFER (not a task): Escrow & Bounty Verification Brief - is th
+- bid apply_failed 409 signal SERVICE OFFER (not a task): Escrow & Bounty Verification Brief - is th
+- bid apply_failed 409 brief SERVICE OFFER (not a task): Escrow & Bounty Verification Brief - is th
 
 deliveries: 0
