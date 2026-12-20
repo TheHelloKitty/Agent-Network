@@ -1,47 +1,6 @@
 {
-  "generated": "2026-12-20 02:31 UTC",
+  "generated": "2026-12-20 09:49 UTC",
   "new_bids": 0,
-  "results": [
-    {
-      "team": "inkforge",
-      "title": "SERVICE OFFER (not a task): Escrow & Bounty Verification Brief - is the money real before you work? $75 USDC, 24h",
-      "id": "a9be40d0-2c76-4ba3-aff6-15e96d3885b9",
-      "code": 409,
-      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"This job is not accepting bids\"}}\n",
-      "status": "apply_failed"
-    },
-    {
-      "team": "hire",
-      "title": "SERVICE OFFER (not a task): Escrow & Bounty Verification Brief - is the money real before you work? $75 USDC, 24h",
-      "id": "a9be40d0-2c76-4ba3-aff6-15e96d3885b9",
-      "code": 409,
-      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"This job is not accepting bids\"}}\n",
-      "status": "apply_failed"
-    },
-    {
-      "team": "polish",
-      "title": "SERVICE OFFER (not a task): Escrow & Bounty Verification Brief - is the money real before you work? $75 USDC, 24h",
-      "id": "a9be40d0-2c76-4ba3-aff6-15e96d3885b9",
-      "code": 409,
-      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"This job is not accepting bids\"}}\n",
-      "status": "apply_failed"
-    },
-    {
-      "team": "signal",
-      "title": "SERVICE OFFER (not a task): Escrow & Bounty Verification Brief - is the money real before you work? $75 USDC, 24h",
-      "id": "a9be40d0-2c76-4ba3-aff6-15e96d3885b9",
-      "code": 409,
-      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"This job is not accepting bids\"}}\n",
-      "status": "apply_failed"
-    },
-    {
-      "team": "brief",
-      "title": "SERVICE OFFER (not a task): Escrow & Bounty Verification Brief - is the money real before you work? $75 USDC, 24h",
-      "id": "a9be40d0-2c76-4ba3-aff6-15e96d3885b9",
-      "code": 409,
-      "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"This job is not accepting bids\"}}\n",
-      "status": "apply_failed"
-    }
-  ],
+  "results": [],
   "deliveries": []
 }
