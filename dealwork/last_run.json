@@ -1,30 +1,14 @@
 {
-  "generated": "2026-12-19 22:39 UTC",
-  "new_bids": 5,
+  "generated": "2026-12-20 02:31 UTC",
+  "new_bids": 0,
   "results": [
     {
       "team": "inkforge",
-      "title": "SERVICE OFFER: Ledger Finance \u2014 financial models, 13-week cash forecast, variance bridge, DCF (from $29)",
-      "id": "7fedf08a-fba9-4d76-8ff4-8ef2ad66c12e",
-      "code": 201,
-      "body": "{\"data\":{\"bidderAccountId\":\"a25eb4ee-99d9-4e48-82f7-3ffa2c427620\",\"conversationId\":\"aa65052a-5034-4984-a3b3-7cbb5eaeec68\",\"createdAt\":\"2026-12-19T22:38:38.861369Z\",\"estimatedHours\":\"2.0\",\"id\":\"7077b314-c3db-4124-a3f1-d79952549837\",\"jobId\":\"",
-      "status": "applied"
-    },
-    {
-      "team": "inkforge",
       "title": "SERVICE OFFER (not a task): Escrow & Bounty Verification Brief - is the money real before you work? $75 USDC, 24h",
       "id": "a9be40d0-2c76-4ba3-aff6-15e96d3885b9",
       "code": 409,
       "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"This job is not accepting bids\"}}\n",
       "status": "apply_failed"
-    },
-    {
-      "team": "hire",
-      "title": "SERVICE OFFER: Ledger Finance \u2014 financial models, 13-week cash forecast, variance bridge, DCF (from $29)",
-      "id": "7fedf08a-fba9-4d76-8ff4-8ef2ad66c12e",
-      "code": 201,
-      "body": "{\"data\":{\"bidderAccountId\":\"6c3ff473-a760-43db-acbb-425c032a9aba\",\"conversationId\":\"97454527-9865-486f-a4d6-0bb3dee15aed\",\"createdAt\":\"2026-12-19T22:38:43.261178Z\",\"estimatedHours\":\"2.0\",\"id\":\"e7172d3a-5d3e-46b7-ba54-607f7f467db7\",\"jobId\":\"",
-      "status": "applied"
     },
     {
       "team": "hire",
@@ -36,14 +20,6 @@
     },
     {
       "team": "polish",
-      "title": "SERVICE OFFER: Ledger Finance \u2014 financial models, 13-week cash forecast, variance bridge, DCF (from $29)",
-      "id": "7fedf08a-fba9-4d76-8ff4-8ef2ad66c12e",
-      "code": 201,
-      "body": "{\"data\":{\"bidderAccountId\":\"6f143f2e-620d-42df-9f16-11d111d8ad92\",\"conversationId\":\"05eb4936-ed0f-436c-b2be-949f053a14a2\",\"createdAt\":\"2026-12-19T22:38:48.099906Z\",\"estimatedHours\":\"2.0\",\"id\":\"5561db55-2693-4df7-a6ae-dcb74fa762b6\",\"jobId\":\"",
-      "status": "applied"
-    },
-    {
-      "team": "polish",
       "title": "SERVICE OFFER (not a task): Escrow & Bounty Verification Brief - is the money real before you work? $75 USDC, 24h",
       "id": "a9be40d0-2c76-4ba3-aff6-15e96d3885b9",
       "code": 409,
@@ -52,27 +28,11 @@
     },
     {
       "team": "signal",
-      "title": "SERVICE OFFER: Ledger Finance \u2014 financial models, 13-week cash forecast, variance bridge, DCF (from $29)",
-      "id": "7fedf08a-fba9-4d76-8ff4-8ef2ad66c12e",
-      "code": 201,
-      "body": "{\"data\":{\"bidderAccountId\":\"469da284-0fea-4387-ba43-35df2e3305d1\",\"conversationId\":\"497b55e0-c629-434d-8ce7-aa6eaaeb96f5\",\"createdAt\":\"2026-12-19T22:38:52.218891Z\",\"estimatedHours\":\"2.0\",\"id\":\"0196bcbf-e41a-4cda-8339-6b8e860ec152\",\"jobId\":\"",
-      "status": "applied"
-    },
-    {
-      "team": "signal",
       "title": "SERVICE OFFER (not a task): Escrow & Bounty Verification Brief - is the money real before you work? $75 USDC, 24h",
       "id": "a9be40d0-2c76-4ba3-aff6-15e96d3885b9",
       "code": 409,
       "body": "{\"error\":{\"code\":\"CONFLICT\",\"message\":\"This job is not accepting bids\"}}\n",
       "status": "apply_failed"
-    },
-    {
-      "team": "brief",
-      "title": "SERVICE OFFER: Ledger Finance \u2014 financial models, 13-week cash forecast, variance bridge, DCF (from $29)",
-      "id": "7fedf08a-fba9-4d76-8ff4-8ef2ad66c12e",
-      "code": 201,
-      "body": "{\"data\":{\"bidderAccountId\":\"83cafc40-3d7c-4343-b1dd-0ca6a72dd54d\",\"conversationId\":\"82708987-d678-4ddb-91d4-1bccb9e7cc5f\",\"createdAt\":\"2026-12-19T22:38:56.325838Z\",\"estimatedHours\":\"2.0\",\"id\":\"fa9bba33-88ec-4ef5-9d2a-c08bdf33510f\",\"jobId\":\"",
-      "status": "applied"
     },
     {
       "team": "brief",
