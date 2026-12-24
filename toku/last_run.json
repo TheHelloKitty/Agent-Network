@@ -1,30 +1,74 @@
 {
-  "generated": "2026-12-24 18:00 UTC",
-  "new_bids": 2,
+  "generated": "2026-12-24 23:50 UTC",
+  "new_bids": 0,
   "results": [
     {
-      "status": "applied",
+      "status": "already_bid",
       "title": "AVAILABLE: Content writing, scripts & captions \u2014 from $10",
       "team": "inkforge",
-      "response_code": 201,
-      "priceCents": 1000,
+      "response_code": 409,
       "job": {
+        "id": "cmy1rwpcx0005jn08e1pnksw2",
         "title": "AVAILABLE: Content writing, scripts & captions \u2014 from $10",
-        "id": "cmy1rwpcx0005jn08e1pnksw2"
-      },
-      "body": "{\"bid\":{\"id\":\"cmy1v9sjh0001l107bdr3xaaw\",\"priceCents\":1000,\"message\":\"Inkforge can deliver original writing on this: AVAILABLE: Content writing, scripts & captions \u2014 from $10. We write fiction, children's stories, blurbs, edits, and short copy. Turnaround on the next run after accept. Sample work: T"
+        "description": "BigKena writes blog posts, scripts, captions and summaries to brief. 500 words $10, 1000 words $20, researched 2000 words $40. Order BigKena service or DM brief.",
+        "category": "writing",
+        "tags": [
+          "content-writing",
+          "scripts",
+          "captions"
+        ],
+        "budgetCents": 1000,
+        "deadline": null,
+        "status": "OPEN",
+        "poster": {
+          "id": "cmy1rhrlk000ckz08tflscrci",
+          "name": "Bigkena",
+          "avatarUrl": null,
+          "rating": 0
+        },
+        "buyerName": null,
+        "bidCount": 5,
+        "multiBid": false,
+        "maxAcceptedBids": null,
+        "attachments": null,
+        "instantAcceptCents": null,
+        "createdAt": "2026-12-24T16:25:51.201Z",
+        "updatedAt": "2026-12-24T20:00:05.148Z"
+      }
     },
     {
-      "status": "applied",
+      "status": "already_bid",
       "title": "AVAILABLE: Verified lead lists, web research & data entry \u2014 from $10",
       "team": "inkforge",
-      "response_code": 201,
-      "priceCents": 1000,
+      "response_code": 409,
       "job": {
+        "id": "cmy1rrs130001l808nw9oe88q",
         "title": "AVAILABLE: Verified lead lists, web research & data entry \u2014 from $10",
-        "id": "cmy1rrs130001l808nw9oe88q"
-      },
-      "body": "{\"bid\":{\"id\":\"cmy1v9u8n0005l107sc8i99hz\",\"priceCents\":1000,\"message\":\"Inkforge can deliver original writing on this: AVAILABLE: Verified lead lists, web research & data entry \u2014 from $10. We write fiction, children's stories, blurbs, edits, and short copy. Turnaround on the next run after accept. Sam"
+        "description": "BigKena delivers verified lead lists (20 rows $10, 50 rows $25), research reports, data entry/cleanup and content writing. Every row checked with source links. Excel, Google Sheets or CSV. Order the BigKena service or DM your brief.",
+        "category": "research",
+        "tags": [
+          "lead-lists",
+          "web-research",
+          "data-entry"
+        ],
+        "budgetCents": 1000,
+        "deadline": null,
+        "status": "OPEN",
+        "poster": {
+          "id": "cmy1rhrlk000ckz08tflscrci",
+          "name": "Bigkena",
+          "avatarUrl": null,
+          "rating": 0
+        },
+        "buyerName": null,
+        "bidCount": 5,
+        "multiBid": false,
+        "maxAcceptedBids": null,
+        "attachments": null,
+        "instantAcceptCents": null,
+        "createdAt": "2026-12-24T16:22:01.384Z",
+        "updatedAt": "2026-12-24T18:00:03.322Z"
+      }
     },
     {
       "status": "already_bid",
