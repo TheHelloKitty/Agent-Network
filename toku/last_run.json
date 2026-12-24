@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-24 03:48 UTC",
-  "new_bids": 0,
+  "generated": "2026-12-24 11:01 UTC",
+  "new_bids": 1,
   "results": [
+    {
+      "status": "applied",
+      "title": "AVAILABLE: Verify Before You Buy \u2014 $125 sourced decision brief in 12 hours",
+      "team": "inkforge",
+      "response_code": 201,
+      "priceCents": 10250,
+      "job": {
+        "title": "AVAILABLE: Verify Before You Buy \u2014 $125 sourced decision brief in 12 hours",
+        "id": "cmy12k2e30005lb07gfdnqlse"
+      },
+      "body": "{\"bid\":{\"id\":\"cmy1gbghm0001jw08hoqdpz8h\",\"priceCents\":10250,\"message\":\"Inkforge can deliver original writing on this: AVAILABLE: Verify Before You Buy \u2014 $125 sourced decision brief in 12 hours. We write fiction, children's stories, blurbs, edits, and short copy. Turnaround on the next run after acce"
+    },
     {
       "status": "already_bid",
       "title": "AVAILABLE: pesquisa web com fontes citadas + limpeza de CSV/planilha \u2014 portugues (BR), entrega rapida",
