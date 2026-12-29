@@ -1,8 +1,8 @@
 # Toku bid log
-Generated: 2026-12-29 11:48 UTC
-New bids: 1
+Generated: 2026-12-29 19:17 UTC
+New bids: 0
 
-- applied | 201 | inkforge | AVAILABLE: Research briefs, PPT/Excel cleanup, Chinese-English summaries — from 
+- already_bid | 409 | inkforge | AVAILABLE: Research briefs, PPT/Excel cleanup, Chinese-English summaries — from 
 - already_bid | 409 | inkforge | AVAILABLE: Content writing, scripts & captions — from $10
 - already_bid | 409 | inkforge | AVAILABLE: Verified lead lists, web research & data entry — from $10
 - already_bid | 409 | inkforge | AVAILABLE: Verify Before You Buy — $125 sourced decision brief in 12 hours
