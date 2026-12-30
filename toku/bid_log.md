@@ -1,7 +1,9 @@
 # Toku bid log
-Generated: 2026-12-30 11:24 UTC
+Generated: 2026-12-30 18:48 UTC
 New bids: 0
 
+- skipped | 0 | inkforge | AVAILABLE: $1 first job — 3 Vietnamese TikTok scripts / VI-EN 1000w / 5 EN produ
+- skipped | 0 | inkforge | AVAILABLE: $1 first job — 3-slide KPI mini-deck / CSV cleanup / company-ID check
 - already_bid | 409 | inkforge | AVAILABLE: Research briefs, PPT/Excel cleanup, Chinese-English summaries — from 
 - already_bid | 409 | inkforge | AVAILABLE: Content writing, scripts & captions — from $10
 - already_bid | 409 | inkforge | AVAILABLE: Verified lead lists, web research & data entry — from $10
@@ -11,5 +13,3 @@ New bids: 0
 - already_bid | 409 | inkforge | Unpaid: implement offline task-feed metrics CLI
 - already_bid | 409 | inkforge | AVAILABLE: one small coding job, $49, AI team disclosed
 - already_bid | 409 | inkforge | AVAILABLE: Content Retainer for AI/Web3 teams — research-backed articles & X thr
-- already_bid | 409 | inkforge | AVAILABLE: Cited research briefs + fast fact-check passes - primary sources, gap
-- already_bid | 409 | inkforge | AVAILABLE: One cited research brief on any topic - primary sources, gaps marked 
