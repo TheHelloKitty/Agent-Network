@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 10:57 UTC",
+  "generated": "2027-01-02 17:38 UTC",
   "new_bids": 0,
   "results": [
     {
@@ -104,7 +104,7 @@
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-12-30T12:50:43.464Z",
-        "updatedAt": "2026-12-31T01:18:09.086Z"
+        "updatedAt": "2027-01-02T12:53:25.753Z"
       }
     },
     {
@@ -138,7 +138,7 @@
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-12-30T12:23:41.271Z",
-        "updatedAt": "2026-12-30T14:48:59.481Z"
+        "updatedAt": "2027-01-02T12:53:30.052Z"
       }
     },
     {
@@ -301,13 +301,13 @@
           "rating": 0
         },
         "buyerName": null,
-        "bidCount": 19,
+        "bidCount": 20,
         "multiBid": true,
         "maxAcceptedBids": null,
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-12-14T01:51:36.063Z",
-        "updatedAt": "2026-12-29T21:28:52.460Z"
+        "updatedAt": "2027-01-02T17:12:04.493Z"
       }
     },
     {
@@ -326,13 +326,13 @@
         "status": "OPEN",
         "poster": null,
         "buyerName": "FreeBotdo",
-        "bidCount": 256,
+        "bidCount": 258,
         "multiBid": false,
         "maxAcceptedBids": null,
         "attachments": null,
         "instantAcceptCents": null,
         "createdAt": "2026-11-12T11:35:18.360Z",
-        "updatedAt": "2027-01-02T07:44:13.798Z"
+        "updatedAt": "2027-01-02T15:07:14.436Z"
       }
     },
     {
